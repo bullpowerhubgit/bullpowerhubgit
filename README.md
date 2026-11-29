@@ -1,16 +1,27 @@
-## Hi there 👋
+# Rudolf Sarkany
 
-<!--
-**bullpowerhubgit/bullpowerhubgit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software-Entwickler im Raum München. Ich baue Werkzeuge, die Pflegediensten und der Sozialberatung Büroarbeit abnehmen, mit Schwerpunkt auf KI-Integration und Automatisierung. Am Ende entscheidet immer ein Mensch.
 
-Here are some ideas to get you started:
+**[Portfolio ansehen →](https://bullpowerhubgit.github.io/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte
+
+| Projekt | Worum es geht | Technik |
+|---|---|---|
+| [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung | JavaScript, PWA, Service Worker |
+| [FallKlar](https://github.com/bullpowerhubgit/fallklar) · [live](https://bullpowerhubgit.github.io/fallklar/) | Gleicht Unterlagen mit einer Checkliste ab und zeigt jede Fundstelle; regelbasiert und nachvollziehbar | Python, Streamlit, JavaScript |
+| [Pflege-Telefonassistent](https://github.com/bullpowerhubgit/pflege-assistent) · [live](https://bullpowerhubgit.github.io/pflege-assistent/) | Konzept-Demo: digitaler Assistent nimmt Anrufe an und gibt Dringendes an Menschen weiter | JavaScript, Audio |
+
+## Womit ich arbeite
+
+- **Entwicklung:** JavaScript, Node.js, Python
+- **KI und Automatisierung:** Anbindung von Sprachmodellen, Agenten, EU AI Act
+- **Betrieb:** Supabase, Vercel, Docker, Stripe, Git
+
+## Kontakt
+
+- E-Mail: <aiitecbuuss@gmail.com>
+- Web: [aiitec.online](https://www.aiitec.online/)
+- Sprachen: Deutsch, Serbisch, Ungarisch, Kroatisch
+
+Offen für eine Anstellung im Bereich KI-Integration, Automatisierung oder technischer Support, remote oder im Raum München.
