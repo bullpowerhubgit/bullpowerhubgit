@@ -9,7 +9,7 @@ Software-Entwickler im Raum München. Ich baue Werkzeuge, die Pflegediensten und
 | Projekt | Worum es geht | Technik |
 |---|---|---|
 | [AI Act Agents](https://github.com/bullpowerhubgit/ai-act-agents) | Agenten für die EU-KI-Verordnung: KI-Inventar, Risikoeinstufung per Regelwerk und Claude, Compliance-Report, RSS-Signale. 39 Tests | Node.js, Claude API, SQLite |
-| [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung | JavaScript, PWA, Service Worker |
+| [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung. 36 Tests | JavaScript, PWA, Service Worker |
 | [FallKlar](https://github.com/bullpowerhubgit/fallklar) · [live](https://bullpowerhubgit.github.io/fallklar/) | Gleicht Unterlagen mit einer Checkliste ab und zeigt jede Fundstelle; regelbasiert und nachvollziehbar | Python, Streamlit, JavaScript |
 | [Pflege-Telefonassistent](https://github.com/bullpowerhubgit/pflege-assistent) · [live](https://bullpowerhubgit.github.io/pflege-assistent/) | Konzept-Demo: digitaler Assistent nimmt Anrufe an und gibt Dringendes an Menschen weiter | JavaScript, Audio |
 
