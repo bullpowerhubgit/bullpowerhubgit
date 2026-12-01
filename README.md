@@ -4,7 +4,7 @@
 
 **EN —** Software engineer near Munich focused on **IT-security, binary/firmware analysis, AI integration & automation**. I build tested, auditable tools — security auditing and DevSecOps, EU compliance (CRA, NIS2, EU AI Act, e-invoicing) and 100 % local AI. Rule-based and transparent.
 
-**[Portfolio ansehen → bullpowerhubgit.github.io](https://bullpowerhubgit.github.io/)**
+**[Portfolio → bullpowerhubgit.github.io](https://bullpowerhubgit.github.io/)** · **[AIITEC — Compliance & Lokale KI-Workstation → aiitec-compliance.vercel.app](https://aiitec-compliance.vercel.app/)**
 
 ## Öffentliche Projekte / Public projects
 
@@ -19,6 +19,8 @@
 ## Lokale Security- & Compliance-Produkte (AIITEC)
 
 100 % lokal und **offline** laufende B2B-Werkzeuge (FastAPI · SQLite · lokales Ollama) — jedes getestet, mit SHA256-versiegelten Nachweis-Dossiers und sauberer Architektur (externe Abhängigkeiten injizierbar, Tests vollständig offline). Diese Repositories sind **privat/kommerziell** — Demo auf Anfrage.
+
+**Dienstleistung — Lokale KI- & Security-Workstation:** Ich richte diese Werkzeuge als abgeschottete, 100 % lokale Offline-KI- und Sicherheits-Workstation auf einem Apple-Silicon-Mac ein — keine US-Cloud, keine laufenden Abo-Gebühren (DSGVO). Remote-Einrichtung ab 990 € Festpreis oder schlüsselfertige Offline-KI-Box. Details & Pakete: **[aiitec-compliance.vercel.app](https://aiitec-compliance.vercel.app/)**.
 
 | Produkt | Zweck | Highlights |
 |---|---|---|
@@ -46,4 +48,4 @@ halte mich an **Responsible Disclosure**.
 
 ## Kontakt
 
-**AIITEC** · Rudolf Sarkany · 86923 Finning · [aiitecbuuss@gmail.com](mailto:aiitecbuuss@gmail.com) · [bullpowerhubgit.github.io](https://bullpowerhubgit.github.io/)
+**AIITEC** · Rudolf Sarkany · 86923 Finning · [aiitecbuuss@gmail.com](mailto:aiitecbuuss@gmail.com) · [aiitec-compliance.vercel.app](https://aiitec-compliance.vercel.app/) · [bullpowerhubgit.github.io](https://bullpowerhubgit.github.io/)
