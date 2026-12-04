@@ -18,17 +18,15 @@
 
 ## Lokale Security- & Compliance-Produkte (AIITEC)
 
-100 % lokal und **offline** laufende B2B-Werkzeuge (FastAPI · SQLite · lokales Ollama) — jedes getestet, mit SHA256-versiegelten Nachweis-Dossiers und sauberer Architektur (externe Abhängigkeiten injizierbar, Tests vollständig offline). Diese Repositories sind **privat/kommerziell** — Demo auf Anfrage.
-
-**Dienstleistung — Lokale KI- & Security-Workstation:** Ich richte diese Werkzeuge als abgeschottete, 100 % lokale Offline-KI- und Sicherheits-Workstation auf einem Apple-Silicon-Mac ein — keine US-Cloud, keine laufenden Abo-Gebühren (DSGVO). Remote-Einrichtung ab 990 € Festpreis oder schlüsselfertige Offline-KI-Box. Details & Pakete: **[aiitec-compliance.vercel.app](https://aiitec-compliance.vercel.app/)**.
+100 % lokal und **offline** laufende B2B-Werkzeuge (FastAPI · SQLite · lokales Ollama) — jedes getestet, mit SHA256-Integritätsnachweisen und sauberer Architektur (externe Abhängigkeiten injizierbar, Tests vollständig offline). Diese Repositories sind **privat/kommerziell** — Demo auf Anfrage.
 
 | Produkt | Zweck | Highlights |
 |---|---|---|
-| **firmware-xray** | Firmware-/Binary-Security (EU Cyber Resilience Act) | ELF/Mach-O-Parser, Shannon-Entropie, Weak-Crypto-/Backdoor-Erkennung, CycloneDX-SBOM, CRA-Dossier · 64 Tests |
-| **erechnung-shield** | E-Rechnung & IBAN-Betrugsschutz | EN-16931-Validator, PDF-vs-XML-Forensik, XRechnung-Generator, Steuerberater-Protokoll · 35 Tests |
+| **firmware-xray** | Firmware-/Binary-Security (orientiert an EU Cyber Resilience Act) | ELF/Mach-O-Parser, Shannon-Entropie, Weak-Crypto-/Backdoor-Erkennung, CycloneDX-SBOM, CRA-orientierter Report · 64 Tests |
+| **erechnung-shield** | E-Rechnung & IBAN-Betrugsschutz | EN-16931-Validator, PDF-vs-XML-Forensik, XRechnung-Generator, Steuerberater-Protokoll · 54 Tests |
 | **vendor-vault** | NIS2-/Lieferketten-Sicherheit | passiver Außenflächen-Scan (SPF/DMARC/MTA-STS/TLS), Risiko-Score, Compliance-Dossier · 75 Tests |
 | **incident-forge** | Root-Cause- & Post-Mortem-Engine | Multi-Log-Korrelation, Mermaid-Zeitleiste, Runbook-PDF · 68 Tests |
-| **pflegetresor** | Pflege-/Praxis-Compliance | Doku-/Abrechnungs-Prüfer, § 5 ArbZG-Check, EU-AI-Act-Nachweis · 52 Tests |
+| **pflegetresor** | Pflege-/Praxis-Compliance | Doku-/Abrechnungs-Prüfer, § 5 ArbZG-Check, AI-Act-Selbstauskunft (Vorlage) · 52 Tests |
 
 ## Tech-Stack & Werkzeuge
 
