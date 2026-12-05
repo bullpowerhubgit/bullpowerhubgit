@@ -11,7 +11,6 @@
 | Projekt | Worum es geht | Technik |
 |---|---|---|
 | [**ssl-check**](https://github.com/bullpowerhubgit/ssl-check) | Pipe-fähiges CLI, das TLS/SSL-Zertifikate prüft: Restlaufzeit, saubere Exit-Codes, JSONL-Ausgabe. 60 Tests, MIT-Lizenz | Python, cryptography |
-| [AI Act Agents](https://github.com/bullpowerhubgit/ai-act-agents) | Agenten für die EU-KI-Verordnung: KI-Inventar, Risikoeinstufung per Regelwerk und Claude, Compliance-Report, RSS-Signale. 39 Tests | Node.js, Claude API, SQLite |
 | [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung. 36 Tests | JavaScript, PWA, Service Worker |
 | [FallKlar](https://github.com/bullpowerhubgit/fallklar) · [live](https://bullpowerhubgit.github.io/fallklar/) | Gleicht Unterlagen mit einer Checkliste ab und zeigt jede Fundstelle; regelbasiert und nachvollziehbar | Python, Streamlit, JavaScript |
 | [Pflege-Telefonassistent](https://github.com/bullpowerhubgit/pflege-assistent) · [live](https://bullpowerhubgit.github.io/pflege-assistent/) | Konzept-Demo: digitaler Assistent nimmt Anrufe an und gibt Dringendes an Menschen weiter | JavaScript, Audio |
@@ -23,10 +22,12 @@
 | Produkt | Zweck | Highlights |
 |---|---|---|
 | **firmware-xray** | Firmware-/Binary-Security (orientiert an EU Cyber Resilience Act) | ELF/Mach-O-Parser, Shannon-Entropie, Weak-Crypto-/Backdoor-Erkennung, CycloneDX-SBOM, CRA-orientierter Report · 64 Tests |
-| **erechnung-shield** | E-Rechnung & IBAN-Betrugsschutz | EN-16931-Validator, PDF-vs-XML-Forensik, XRechnung-Generator, Steuerberater-Protokoll · 54 Tests |
+| **erechnung-shield** | E-Rechnung & IBAN-Betrugsschutz | EN-16931-Validator, PDF-vs-XML-Forensik, XRechnung-Generator, Steuerberater-Protokoll · 55 Tests |
 | **vendor-vault** | NIS2-/Lieferketten-Sicherheit | passiver Außenflächen-Scan (SPF/DMARC/MTA-STS/TLS), Risiko-Score, Compliance-Dossier · 75 Tests |
 | **incident-forge** | Root-Cause- & Post-Mortem-Engine | Multi-Log-Korrelation, Mermaid-Zeitleiste, Runbook-PDF · 68 Tests |
-| **pflegetresor** | Pflege-/Praxis-Compliance | Doku-/Abrechnungs-Prüfer, § 5 ArbZG-Check, AI-Act-Selbstauskunft (Vorlage) · 52 Tests |
+| **pflegetresor** | Pflege-/Praxis-Compliance | Doku-/Abrechnungs-Prüfer, § 5 ArbZG-Check, AI-Act-Selbstauskunft (Vorlage) · 54 Tests |
+
+Außerdem privat: **ai-act-agents** — Agenten für die EU-KI-Verordnung (KI-Inventar, Risikoeinstufung per Regelwerk + Claude, Compliance-Report, RSS-Signale; Node.js · Claude API · SQLite, 39 Tests). Demo auf Anfrage.
 
 ## Tech-Stack & Werkzeuge
 
