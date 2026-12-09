@@ -1,49 +1,37 @@
 # Rudolf Sarkany
 
-**DE —** Software-Entwickler im Raum München mit Fokus auf **IT-Security, Binary-/Firmware-Analyse, KI-Integration & Automatisierung**. Ich baue getestete, nachvollziehbare Werkzeuge — von Security-Auditing und DevSecOps über EU-Compliance (CRA, NIS2, EU AI Act, E-Rechnung) bis zu 100 % lokaler KI. Regelbasiert und transparent; am Ende entscheidet immer ein Mensch.
+Software Developer mit Schwerpunkt **Python, KI-Automatisierung, APIs & Integrationen und Security-/Ops-Tooling**. Bachelor Ingenieur Informatiker (TU Budapest), davor viele Jahre Industrieautomation, Sondermaschinenbau und Inbetriebnahme. Ich baue kleine, getestete Werkzeuge, deren Ergebnisse nachvollziehbar sind.
 
-**EN —** Software engineer near Munich focused on **IT-security, binary/firmware analysis, AI integration & automation**. I build tested, auditable tools — security auditing and DevSecOps, EU compliance (CRA, NIS2, EU AI Act, e-invoicing) and 100 % local AI. Rule-based and transparent.
+Wohnort Finning (Großraum München) · Arbeit zu 100 % remote · Deutsch C1, Englisch A2
 
-**[Portfolio → bullpowerhubgit.github.io](https://bullpowerhubgit.github.io/)**
+## Referenzprojekt: secops-automation
 
-## Öffentliche Projekte / Public projects
+**[github.com/bullpowerhubgit/secops-automation](https://github.com/bullpowerhubgit/secops-automation)**
+
+Prüft Rechner unter macOS, Linux und Windows nur lesend auf grundlegende Sicherheitseinstellungen (Festplattenverschlüsselung, Firewall, Patch-Stand, Autostart, Backup) und liefert das Ergebnis als JSON-Bericht. Entfernte Linux-Rechner werden per SSH geprüft.
+
+- **Nutzen:** ein einheitlicher Prüfvertrag für drei Betriebssysteme; fehlende Rechte ergeben `unknown` statt eines falschen Fehlers; Hostnamen und Benutzer werden im Bericht pseudonymisiert.
+- **Technik:** Python · Linux · SSH · JSON-Reporting · Bash · automatisches Quality Gate (Syntax, shellcheck, gitleaks, Tests, HTTP-Rauchtest)
+- **Qualität:** 57 automatische Tests; schreibende Änderungen nur nach Dry-Run und Einmal-Token.
+- **Arbeitsweise:** zeigt, wie ich mit Coding Agents (Claude Code, lokale Modelle über Ollama) strukturiert und überprüfbar arbeite.
+
+## Weitere öffentliche Projekte
 
 | Projekt | Worum es geht | Technik |
 |---|---|---|
-| [**ssl-check**](https://github.com/bullpowerhubgit/ssl-check) | Pipe-fähiges CLI, das TLS/SSL-Zertifikate prüft: Restlaufzeit, saubere Exit-Codes, JSONL-Ausgabe. 60 Tests, MIT-Lizenz | Python, cryptography |
+| [ssl-check](https://github.com/bullpowerhubgit/ssl-check) | Kommandozeilen-Werkzeug, das TLS-Zertifikate prüft: Restlaufzeit, saubere Exit-Codes, JSONL-Ausgabe für Pipelines. 60 Tests, MIT-Lizenz | Python, cryptography |
 | [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung. 36 Tests | JavaScript, PWA, Service Worker |
-| [FallKlar](https://github.com/bullpowerhubgit/fallklar) · [live](https://bullpowerhubgit.github.io/fallklar/) | Gleicht Unterlagen mit einer Checkliste ab und zeigt jede Fundstelle; regelbasiert und nachvollziehbar | Python, Streamlit, JavaScript |
-| [Pflege-Telefonassistent](https://github.com/bullpowerhubgit/pflege-assistent) · [live](https://bullpowerhubgit.github.io/pflege-assistent/) | Konzept-Demo: digitaler Assistent nimmt Anrufe an und gibt Dringendes an Menschen weiter | JavaScript, Audio |
+| [FallKlar](https://github.com/bullpowerhubgit/fallklar) · [live](https://bullpowerhubgit.github.io/fallklar/) | Gleicht Unterlagen mit einer Checkliste ab und zeigt jede Fundstelle; bewusst regelbasiert, damit jedes Ergebnis nachvollziehbar bleibt | Python, Streamlit, JavaScript |
 
-## Lokale Security- & Compliance-Werkzeuge
+## Womit ich arbeite
 
-100 % lokal und **offline** laufende B2B-Werkzeuge (FastAPI · SQLite · lokales Ollama) — jedes getestet, mit SHA256-Integritätsnachweisen und sauberer Architektur (externe Abhängigkeiten injizierbar, Tests vollständig offline). Diese Repositories sind **privat/kommerziell** — Demo auf Anfrage.
+- **Sprachen:** Python · TypeScript / JavaScript (Node.js) · Bash · SQL
+- **APIs & Integrationen:** REST-APIs · Webhooks (HMAC-Signatur, Zeitfenster) · JSON / XML · OAuth
+- **KI-Automatisierung:** Coding Agents (Claude Code) · lokale Modelle über Ollama · Claude API · regelbasierte Abläufe, bei denen am Ende ein Mensch entscheidet
+- **Security & Betrieb:** Secret-Scans (gitleaks) · TLS-Prüfungen · Linux, macOS, Windows · SSH · Docker · Git / GitHub
+- **Qualität:** automatisierte Tests (pytest) · Quality Gates vor jedem Commit · Runbooks je Skript
 
-| Produkt | Zweck | Highlights |
-|---|---|---|
-| **firmware-xray** | Firmware-/Binary-Security (orientiert an EU Cyber Resilience Act) | ELF/Mach-O-Parser, Shannon-Entropie, Weak-Crypto-/Backdoor-Erkennung, CycloneDX-SBOM, CRA-orientierter Report · 64 Tests |
-| **erechnung-shield** | E-Rechnung & IBAN-Betrugsschutz | EN-16931-Validator, PDF-vs-XML-Forensik, XRechnung-Generator, Steuerberater-Protokoll · 55 Tests |
-| **vendor-vault** | NIS2-/Lieferketten-Sicherheit | passiver Außenflächen-Scan (SPF/DMARC/MTA-STS/TLS), Risiko-Score, Compliance-Dossier · 75 Tests |
-| **incident-forge** | Root-Cause- & Post-Mortem-Engine | Multi-Log-Korrelation, Mermaid-Zeitleiste, Runbook-PDF · 68 Tests |
-| **pflegetresor** | Pflege-/Praxis-Compliance | Doku-/Abrechnungs-Prüfer, § 5 ArbZG-Check, AI-Act-Selbstauskunft (Vorlage) · 54 Tests |
-
-Außerdem privat: **ai-act-agents** — Agenten für die EU-KI-Verordnung (KI-Inventar, Risikoeinstufung per Regelwerk + Claude, Compliance-Report, RSS-Signale; Node.js · Claude API · SQLite, 39 Tests). Demo auf Anfrage.
-
-## Tech-Stack & Werkzeuge
-
-- **Sprachen:** Python · TypeScript / JavaScript · Bash
-- **Security & DevSecOps:** TLS-/Domain-Auditing · SPF/DMARC/MTA-STS/DNSSEC · Binary-/Firmware-Analyse (ELF/Mach-O, Entropie) · SBOM (CycloneDX), CVE- & Secret-Scans · YARA · Linux & Kali
-- **Backend & Web:** FastAPI · Node.js · Next.js · SQLite · Docker
-- **KI (lokal & API):** Ollama / lokale LLMs · Claude API · regelbasierte Agenten
-- **Qualität:** automatisierte Tests (pytest/vitest) · ruff · injizierbare Architektur · reproduzierbare Nachweise (SHA256)
-
-## Verantwortungsvolle Security-Praxis
-
-Meine Security-Werkzeuge sind **defensiv und nur-lesend**. Ich prüfe ausschließlich
-**autorisierte Ziele** (eigene Systeme oder Bug-Bounty mit schriftlicher Freigabe) und
-halte mich an **Responsible Disclosure**.
-
-> _Authorized testing & defensive security only — no scanning or testing of systems without permission._
+Meine Security-Werkzeuge sind defensiv und nur lesend. Ich prüfe ausschließlich eigene Systeme oder Ziele mit schriftlicher Freigabe.
 
 ## Kontakt
 
