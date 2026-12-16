@@ -2,7 +2,7 @@
 
 Software Developer mit Schwerpunkt **Python, KI-Automatisierung, APIs & Integrationen und Security-/Ops-Tooling**. Bachelor Ingenieur Informatiker (TU Budapest), davor viele Jahre Industrieautomation, Sondermaschinenbau und Inbetriebnahme. Ich baue kleine, getestete Werkzeuge, deren Ergebnisse nachvollziehbar sind.
 
-Wohnort Finning (Großraum München) · Arbeit zu 100 % remote · Deutsch C1, Englisch A2
+Wohnort Finning (Großraum München) · Arbeit zu 100 % remote · Deutsch C1, Englisch B1
 
 **Profile:** [Upwork](https://www.upwork.com/freelancers/~012c8a0bee72eee845) · [Malt](https://www.malt.com/profile/rudolfsarkany) · [Fiverr](https://www.fiverr.com/dragonect) · [YouTube](https://www.youtube.com/@AIITECrs) · [Gumroad](https://aiitec.gumroad.com)
 
