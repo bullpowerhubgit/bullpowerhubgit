@@ -4,7 +4,7 @@ Software Developer mit Schwerpunkt **Python, KI-Automatisierung, APIs & Integrat
 
 Wohnort Finning (Großraum München) · Arbeit zu 100 % remote · Deutsch C1, Englisch B1
 
-**Profile:** [Upwork](https://www.upwork.com/freelancers/~012c8a0bee72eee845) · [Malt](https://www.malt.com/profile/rudolfsarkany) · [Fiverr](https://www.fiverr.com/dragonect) · [YouTube](https://www.youtube.com/@AIITECrs) · [Gumroad](https://aiitec.gumroad.com)
+**Profile:** [Upwork](https://www.upwork.com/freelancers/~012c8a0bee72eee845) · [Malt](https://www.malt.com/profile/rudolfsarkany) · [LinkedIn](https://www.linkedin.com/in/rudolf-sarkany-39a2b435b) · [Fiverr](https://www.fiverr.com/dragonect) · [YouTube](https://www.youtube.com/@AIITECrs) · [Gumroad](https://aiitec.gumroad.com)
 
 ## Referenzprojekt: secops-automation
 
