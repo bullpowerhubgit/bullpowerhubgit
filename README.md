@@ -2,9 +2,9 @@
 
 Software Developer mit Schwerpunkt **Python, KI-Automatisierung, APIs & Integrationen und Security-/Ops-Tooling**. Bachelor Ingenieur Informatiker (TU Budapest), davor viele Jahre Industrieautomation, Sondermaschinenbau und Inbetriebnahme. Ich baue kleine, getestete Werkzeuge, deren Ergebnisse nachvollziehbar sind.
 
-Wohnort Finning (Großraum München) · Arbeit zu 100 % remote · Deutsch C1, Englisch fließend
+Wohnort Finning (Großraum München) · Arbeit zu 100 % remote · Deutsch C1, Englisch A2
 
-**Profile:** [Upwork](https://www.upwork.com/freelancers/~012c8a0bee72eee845) · [Malt](https://www.malt.com/profile/rudolfsarkany) · [LinkedIn](https://www.linkedin.com/in/rudolf-sarkany-39a2b435b) · [Fiverr](https://www.fiverr.com/dragonect) · [YouTube](https://www.youtube.com/@AIITECrs) · [Gumroad](https://aiitec.gumroad.com)
+**Profile:** [freelancermap](https://www.freelancermap.de/profil/rudolf-sarkany) · [freelance.de](https://www.freelance.de/freelancer/436653-) · [Upwork](https://www.upwork.com/freelancers/~012c8a0bee72eee845) · [Malt](https://www.malt.com/profile/rudolfsarkany) · [LinkedIn](https://www.linkedin.com/in/rudolf-sarkany-39a2b435b) · [Fiverr](https://www.fiverr.com/dragonect) · [YouTube](https://www.youtube.com/@AIITECrs) · [Gumroad](https://aiitec.gumroad.com)
 
 ## Referenzprojekt: secops-automation
 
@@ -22,7 +22,7 @@ Prüft Rechner unter macOS, Linux und Windows nur lesend auf grundlegende Sicher
 | Projekt | Worum es geht | Technik |
 |---|---|---|
 | [ssl-check](https://github.com/bullpowerhubgit/ssl-check) | Kommandozeilen-Werkzeug, das TLS-Zertifikate prüft: Restlaufzeit, saubere Exit-Codes, JSONL-Ausgabe für Pipelines. 60 Tests, MIT-Lizenz | Python, cryptography |
-| [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung. 36 Tests | JavaScript, PWA, Service Worker |
+| [Dienstplan-Wächter](https://github.com/bullpowerhubgit/dienstplan-waechter) · [live](https://bullpowerhubgit.github.io/dienstplan-waechter/) | Prüft Pflege-Dienstpläne gegen Ruhezeiten nach § 5 ArbZG, Mindestbesetzung und Qualifikation; findet Einspringer bei Krankmeldung. 63 Tests | JavaScript, PWA, Service Worker |
 | [FallKlar](https://github.com/bullpowerhubgit/fallklar) · [live](https://bullpowerhubgit.github.io/fallklar/) | Gleicht Unterlagen mit einer Checkliste ab und zeigt jede Fundstelle; bewusst regelbasiert, damit jedes Ergebnis nachvollziehbar bleibt | Python, Streamlit, JavaScript |
 
 ## Womit ich arbeite
